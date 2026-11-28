@@ -11,14 +11,15 @@ React · TypeScript · CSS · D3.js · GraphQL/Apollo · Redux Toolkit · Vite �
 
 <h3>Projects</h3>
 <ul>
-<li><b>Stock Dashboard</b> —
-  A responsive React, TypeScript, and D3 dashboard for exploring daily and weekly ticker prices that links a sortable price history grid to interactive charts. <a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a> 
+  <li><b>Digital Pathology Viewer</b> —
+    Overview of digital pathology platform viewer with multi-slide review, annotation drawing and editing with live area measurement, and comments. 
+<a href="https://github.com/nlevick/pathology-viewer-demo">Walkthrough</a>
+</li>
 <li><b>OpenSeadragon + deck.gl</b> — 
   Deep-zoom image viewer with a GPU-accelerated overlay of up to 200,000 selectable annotation paths to test annotation rendering while preserving the existing viewer’s pan and zoom behavior. <a href="https://nlevick.github.io/osd-deckgl-prototype/">Demo</a>  ·  <a href="https://nlevick.github.io/osd-deckgl-prototype/">Source Code</a>
 </li>
-  <!-- <li><a href="https://indicalab.com/clinical-products/halo-ap-dx/"><b>HaloAP</b></a> — 
-FDA 510(k)-cleared digital pathology platform serving clinicians at hundreds of sites globally. React, TypeScript, GraphQL, OpenSeadragon image viewer. Formative and 
-  summative UX testing for regulatory clearance. <a href="https://github.com/nlevick/pathology-viewer-demo">Demo</a>. -->
+<li><b>Stock Dashboard</b> —
+  A responsive React, TypeScript, and D3 dashboard for exploring daily and weekly ticker prices that links a sortable price history grid to interactive charts. <a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a> 
 </ul>
 
 <h3>Contact</h3>
