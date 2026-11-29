@@ -6,6 +6,8 @@
 <p>For the past 9 years, I've been the lead frontend engineer on a digital pathology platform, taking 
 it from greenfield to an FDA 510(k)-cleared medical device and beyond. With no design team, I owned the architecture, UI design, UX testing, and the full frontend stack.</p>
 
+<h4><a href="https://nlevick.github.io/portfolio"/>View my portfolio</a></h4>
+
 <h3>Tech</h3>
 React · TypeScript · CSS · D3.js · GraphQL/Apollo · Redux Toolkit · Vite · AG Grid · OpenSeadragon · Vitest 
 
@@ -13,19 +15,22 @@ React · TypeScript · CSS · D3.js · GraphQL/Apollo · Redux Toolkit · Vite �
 <ul>
   <li><b>Digital Pathology Viewer</b> —
     Overview of digital pathology platform viewer with multi-slide review, annotation drawing and editing with live area measurement, and comments. 
-<a href="https://github.com/nlevick/pathology-viewer-demo">Walkthrough</a>
+    
+<div><a href="https://github.com/nlevick/pathology-viewer-demo">Walkthrough</a></div>
 </li>
 <li><b>OpenSeadragon + deck.gl</b> — 
-  Deep-zoom image viewer with a GPU-accelerated overlay of up to 200,000 selectable annotation paths to test annotation rendering while preserving the existing viewer’s pan and zoom behavior. <a href="https://nlevick.github.io/osd-deckgl-prototype/">Demo</a>  ·  <a href="https://nlevick.github.io/osd-deckgl-prototype/">Source Code</a>
+  Deep-zoom image viewer with a GPU-accelerated overlay of up to 200,000 selectable annotation paths to test annotation rendering while preserving the existing viewer’s pan and zoom behavior. 
+  <div><a href="https://nlevick.github.io/osd-deckgl-prototype/">Demo</a>  ·  <a href="https://nlevick.github.io/osd-deckgl-prototype/">Source Code</a></div>
 </li>
 <li><b>Stock Dashboard</b> —
-  A responsive React, TypeScript, and D3 dashboard for exploring daily and weekly ticker prices that links a sortable price history grid to interactive charts. <a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a> 
+  A responsive React, TypeScript, and D3 dashboard for exploring daily and weekly ticker prices that links a sortable price history grid to interactive charts. 
+  <div><a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a></div>
 </ul>
 
 <h3>Contact</h3>
 <p>
-  Currently looking for roles at companies building data-rich products.
-</p>
 Hit me up on <a href="https://linkedin.com/in/nathan-levick" target="_blank" rel="noreferrer">LinkedIn</a>.
+</p>
+
 
 
