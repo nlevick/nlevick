@@ -13,18 +13,22 @@ React · TypeScript · CSS · D3.js · GraphQL/Apollo · Redux Toolkit · Vite �
 
 <h3>Projects</h3>
 <ul>
+    
+  <li><b>Stock Dashboard</b> —
+    Interactive SPY and IBIT candlestick charts with sortable price history and simulated tick replay built with React, TypeScript, and D3.
+    <div><a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a></div>
+  </li>
+  
+  <li><b>OpenSeadragon + deck.gl Prototype</b> — 
+    Deep-zoom image viewer with a GPU-accelerated overlay of up to 200,000 selectable annotation paths to test annotation rendering while preserving the existing viewer’s pan and zoom behavior. 
+    <div><a href="https://nlevick.github.io/osd-deckgl-prototype/">Demo</a>  ·  <a href="https://nlevick.github.io/osd-deckgl-prototype/">Source Code</a></div>
+  </li>
+
   <li><b>Digital Pathology Viewer</b> —
     Overview of digital pathology platform viewer with multi-slide review, annotation drawing and editing with live area measurement, and comments. 
-    
-<div><a href="https://github.com/nlevick/pathology-viewer-demo">Walkthrough</a></div>
-</li>
-<li><b>OpenSeadragon + deck.gl</b> — 
-  Deep-zoom image viewer with a GPU-accelerated overlay of up to 200,000 selectable annotation paths to test annotation rendering while preserving the existing viewer’s pan and zoom behavior. 
-  <div><a href="https://nlevick.github.io/osd-deckgl-prototype/">Demo</a>  ·  <a href="https://nlevick.github.io/osd-deckgl-prototype/">Source Code</a></div>
-</li>
-<li><b>Stock Dashboard</b> —
-  A responsive React, TypeScript, and D3 dashboard for exploring daily and weekly ticker prices that links a sortable price history grid to interactive charts. 
-  <div><a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a></div>
+    <div><a href="https://github.com/nlevick/pathology-viewer-demo">Walkthrough</a></div>
+  </li>
+
 </ul>
 
 <h3>Contact</h3>
