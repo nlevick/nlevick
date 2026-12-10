@@ -30,7 +30,7 @@ React · TypeScript · CSS · D3.js · GraphQL/Apollo · Redux Toolkit · Vite �
   </li>
   <li><b>Retirement Bond Tent</b> —
     Interactive calculator that projects savings during the accumulation phase and shows how stock and bond allocations change before and after retirement.
-    <div><a href="https://nlevick.github.io/retirement-planners/">Demo</a> and <a href="https://github.com/nlevick/retirement-planners">Source Code</a></div>
+    <div><a href="https://nlevick.github.io/retirement-planners/">Demo</a>   ·   <a href="https://github.com/nlevick/retirement-planners">Source Code</a></div>
   </li>
 
 </ul>
