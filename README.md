@@ -3,7 +3,7 @@
 
 <p>I bring an unconventional background to engineering: fine arts, applied mathematics, and even a stint in screenwriting. That combo gives me a different lens to the work, thinking in systems and in experiences.</p>
 
-<p>For the past 9 years, I've been the lead frontend engineer on a digital pathology platform, taking 
+<p>Since 2018, I've led the frontend of a digital pathology platform, taking 
 it from greenfield to an FDA 510(k)-cleared medical device and beyond. With no design team, I owned the architecture, UI design, UX testing, and the full frontend stack.</p>
 
 <h4><a href="https://nlevick.github.io/portfolio"/>View my portfolio</a></h4>
@@ -17,6 +17,11 @@ React · TypeScript · CSS · D3.js · GraphQL/Apollo · Redux Toolkit · Vite �
   <li><b>Stock Dashboard</b> —
     Interactive SPY and IBIT candlestick charts with sortable price history and simulated tick replay built with React, TypeScript, and D3.
     <div><a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a></div>
+  </li>
+  
+  <li><b>Dashboard Design System</b> —
+    Small public design system for the stock dashboard, with colors, text sizes, and button states for dark and light themes. Its Storybook explains when to use each control.
+    <div><a href="https://nlevick.github.io/stock-dashboard/storybook/">Storybook</a>  ·  <a href="https://github.com/nlevick/stock-dashboard#design-system">Source Code</a></div>
   </li>
   
   <li><b>OpenSeadragon + deck.gl Prototype</b> — 
