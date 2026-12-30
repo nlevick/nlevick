@@ -15,27 +15,28 @@ React · TypeScript · CSS · D3.js · GraphQL/Apollo · Redux Toolkit · Vite �
 <ul>
     
   <li><b>Stock Dashboard</b> —
-    Interactive SPY and IBIT candlestick charts with sortable price history and simulated tick replay built with React, TypeScript, and D3.
-    <div><a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a></div>
-  </li>
-  
-  <li><b>Dashboard Design System</b> —
-    Small public design system for the stock dashboard, with colors, text sizes, and button states for dark and light themes. Its Storybook explains when to use each control.
-    <div><a href="https://nlevick.github.io/stock-dashboard/storybook/">Storybook</a>  ·  <a href="https://github.com/nlevick/stock-dashboard#design-system">Source Code</a></div>
-  </li>
-  
+    Interactive SPY and IBIT candlestick charts with sortable price history and simulated tick replay built with React, TypeScript, and D3 featuring a small public design system with colors, text, and button states for light and dark themes.
+    <div><a href="https://nlevick.github.io/stock-dashboard/">Demo</a>  ·  <a href="https://github.com/nlevick/stock-dashboard">Source Code</a>  ·  <a href="https://nlevick.github.io/stock-dashboard/storybook/">Storybook</a></div>
+   </li>
+    
   <li><b>OpenSeadragon + deck.gl Prototype</b> — 
     Deep-zoom image viewer with a GPU-accelerated overlay of up to 200,000 selectable annotation paths to test annotation rendering while preserving the existing viewer’s pan and zoom behavior. 
     <div><a href="https://nlevick.github.io/osd-deckgl-prototype/">Demo</a>  ·  <a href="https://github.com/nlevick/osd-deckgl-prototype">Source Code</a></div>
   </li>
 
-  <li><b>Digital Pathology Viewer</b> —
-    Overview of digital pathology platform viewer with multi-slide review, annotation drawing and editing with live area measurement, and comments. 
-    <div><a href="https://github.com/nlevick/pathology-viewer-demo">Walkthrough</a></div>
-  </li>
   <li><b>Retirement Bond Tent</b> —
     Interactive calculator that projects savings during the accumulation phase and shows how stock and bond allocations change before and after retirement.
     <div><a href="https://nlevick.github.io/retirement-planners/">Demo</a>   ·   <a href="https://github.com/nlevick/retirement-planners">Source Code</a></div>
+  </li>
+
+  <li><b>Retirement Bond Tent</b> —
+    Interactive calculator that projects savings during the accumulation phase and shows how stock and bond allocations change before and after retirement.
+    <div><a href="https://nlevick.github.io/retirement-planners/">Demo</a>   ·   <a href="https://github.com/nlevick/retirement-planners">Source Code</a></div>
+  </li>
+
+  <li><b>Portfolio</b> —
+    Short case studies of interfaces I designed and built. The site and its animations use vanilla TypeScript and CSS.
+    <div><a href="https://nlevick.github.io/portfolio/">Demo</a>  ·  <a href="https://github.com/nlevick/portfolio">Source Code</a></div>
   </li>
 
 </ul>
